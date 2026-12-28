@@ -72,4 +72,3 @@ jobs:
           path: out/app-debug.apk
           if-no-files-found: error
           retention-days: 30
-concurrency: 
